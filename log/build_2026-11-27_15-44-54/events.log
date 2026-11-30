@@ -1,0 +1,53 @@
+[0.000000] (-) TimerEvent: {}
+[0.000705] (ur_teleop_vision) JobQueued: {'identifier': 'ur_teleop_vision', 'dependencies': OrderedDict()}
+[0.000751] (ur_teleop_vision) JobStarted: {'identifier': 'ur_teleop_vision'}
+[0.099222] (-) TimerEvent: {}
+[0.199556] (-) TimerEvent: {}
+[0.299791] (-) TimerEvent: {}
+[0.399998] (-) TimerEvent: {}
+[0.500193] (-) TimerEvent: {}
+[0.600476] (-) TimerEvent: {}
+[0.700847] (-) TimerEvent: {}
+[0.801101] (-) TimerEvent: {}
+[0.901300] (-) TimerEvent: {}
+[0.924540] (ur_teleop_vision) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision/build', '--no-deps', 'symlink_data'], 'cwd': '/home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision', 'env': OrderedDict([('USER', 'hoangtam'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/hoangtam'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hoangtam'), ('NAME', 'LAPTOP-I33RNH54'), ('WSL_INTEROP', '/run/WSL/5209_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Users/tamvi/.gemini/antigravity/bin:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files/Cloudflare/Cloudflare WARP/:/mnt/c/Program Files/dotnet/:/mnt/c/Users/tamvi/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/tamvi/AppData/Local/Python/bin:/mnt/c/Users/tamvi/AppData/Local/Python/pythoncore-3.14-64/Scripts:/mnt/d/Microsoft VS Code/bin:/mnt/c/Users/tamvi/AppData/Local/Programs/Antigravity IDE/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision'), ('PYTHONPATH', '/home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', '')]), 'shell': False}
+[1.001529] (-) TimerEvent: {}
+[1.101820] (-) TimerEvent: {}
+[1.157944] (ur_teleop_vision) StdoutLine: {'line': b'running develop\n'}
+[1.201974] (-) TimerEvent: {}
+[1.302272] (-) TimerEvent: {}
+[1.328549] (ur_teleop_vision) StdoutLine: {'line': b'running egg_info\n'}
+[1.328682] (ur_teleop_vision) StdoutLine: {'line': b'creating ur_teleop_vision.egg-info\n'}
+[1.329214] (ur_teleop_vision) StdoutLine: {'line': b'writing ur_teleop_vision.egg-info/PKG-INFO\n'}
+[1.329430] (ur_teleop_vision) StdoutLine: {'line': b'writing dependency_links to ur_teleop_vision.egg-info/dependency_links.txt\n'}
+[1.329568] (ur_teleop_vision) StdoutLine: {'line': b'writing entry points to ur_teleop_vision.egg-info/entry_points.txt\n'}
+[1.329857] (ur_teleop_vision) StdoutLine: {'line': b'writing requirements to ur_teleop_vision.egg-info/requires.txt\n'}
+[1.330249] (ur_teleop_vision) StdoutLine: {'line': b'writing top-level names to ur_teleop_vision.egg-info/top_level.txt\n'}
+[1.330306] (ur_teleop_vision) StdoutLine: {'line': b"writing manifest file 'ur_teleop_vision.egg-info/SOURCES.txt'\n"}
+[1.331413] (ur_teleop_vision) StdoutLine: {'line': b"reading manifest file 'ur_teleop_vision.egg-info/SOURCES.txt'\n"}
+[1.332038] (ur_teleop_vision) StdoutLine: {'line': b"writing manifest file 'ur_teleop_vision.egg-info/SOURCES.txt'\n"}
+[1.333560] (ur_teleop_vision) StdoutLine: {'line': b'running build_ext\n'}
+[1.333690] (ur_teleop_vision) StdoutLine: {'line': b'Creating /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/lib/python3.10/site-packages/ur-teleop-vision.egg-link (link to .)\n'}
+[1.334274] (ur_teleop_vision) StdoutLine: {'line': b'Installing gripper_relay_node script to /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/lib/ur_teleop_vision\n'}
+[1.334881] (ur_teleop_vision) StdoutLine: {'line': b'Installing hand_teleop_node script to /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/lib/ur_teleop_vision\n'}
+[1.335113] (ur_teleop_vision) StdoutLine: {'line': b'\n'}
+[1.335238] (ur_teleop_vision) StdoutLine: {'line': b'Installed /home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision\n'}
+[1.335525] (ur_teleop_vision) StdoutLine: {'line': b'running symlink_data\n'}
+[1.335762] (ur_teleop_vision) StdoutLine: {'line': b'creating /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ament_index\n'}
+[1.336083] (ur_teleop_vision) StdoutLine: {'line': b'creating /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ament_index/resource_index\n'}
+[1.336139] (ur_teleop_vision) StdoutLine: {'line': b'creating /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ament_index/resource_index/packages\n'}
+[1.336368] (ur_teleop_vision) StdoutLine: {'line': b'symbolically linking /home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision/resource/ur_teleop_vision -> /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ament_index/resource_index/packages\n'}
+[1.336785] (ur_teleop_vision) StdoutLine: {'line': b'symbolically linking /home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision/package.xml -> /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ur_teleop_vision\n'}
+[1.337179] (ur_teleop_vision) StdoutLine: {'line': b'creating /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ur_teleop_vision/launch\n'}
+[1.337562] (ur_teleop_vision) StdoutLine: {'line': b'symbolically linking /home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision/launch/real_robot_teleop.launch.py -> /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ur_teleop_vision/launch\n'}
+[1.337955] (ur_teleop_vision) StdoutLine: {'line': b'symbolically linking /home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision/launch/sim_teleop.launch.py -> /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ur_teleop_vision/launch\n'}
+[1.338383] (ur_teleop_vision) StdoutLine: {'line': b'symbolically linking /home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision/launch/servo.launch.py -> /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ur_teleop_vision/launch\n'}
+[1.338757] (ur_teleop_vision) StdoutLine: {'line': b'symbolically linking /home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision/launch/teleop_vision.launch.py -> /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ur_teleop_vision/launch\n'}
+[1.339196] (ur_teleop_vision) StdoutLine: {'line': b'creating /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ur_teleop_vision/config\n'}
+[1.339636] (ur_teleop_vision) StdoutLine: {'line': b'symbolically linking /home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision/config/ur_servo_config.yaml -> /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ur_teleop_vision/config\n'}
+[1.340023] (ur_teleop_vision) StdoutLine: {'line': b'symbolically linking /home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision/config/teleop_params.yaml -> /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ur_teleop_vision/config\n'}
+[1.340481] (ur_teleop_vision) StdoutLine: {'line': b'creating /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ur_teleop_vision/models\n'}
+[1.340848] (ur_teleop_vision) StdoutLine: {'line': b'symbolically linking /home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision/models/gesture_recognizer.task -> /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ur_teleop_vision/models\n'}
+[1.375790] (ur_teleop_vision) CommandEnded: {'returncode': 0}
+[1.388398] (ur_teleop_vision) JobEnded: {'identifier': 'ur_teleop_vision', 'rc': 0}
+[1.389070] (-) EventReactorShutdown: {}

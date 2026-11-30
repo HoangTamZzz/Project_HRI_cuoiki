@@ -1,0 +1,35 @@
+[0.926s] Invoking command in '/home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision': PYTHONPATH=/home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision/build --no-deps symlink_data
+[1.157s] running develop
+[1.328s] running egg_info
+[1.328s] creating ur_teleop_vision.egg-info
+[1.328s] writing ur_teleop_vision.egg-info/PKG-INFO
+[1.329s] writing dependency_links to ur_teleop_vision.egg-info/dependency_links.txt
+[1.329s] writing entry points to ur_teleop_vision.egg-info/entry_points.txt
+[1.329s] writing requirements to ur_teleop_vision.egg-info/requires.txt
+[1.330s] writing top-level names to ur_teleop_vision.egg-info/top_level.txt
+[1.330s] writing manifest file 'ur_teleop_vision.egg-info/SOURCES.txt'
+[1.331s] reading manifest file 'ur_teleop_vision.egg-info/SOURCES.txt'
+[1.331s] writing manifest file 'ur_teleop_vision.egg-info/SOURCES.txt'
+[1.333s] running build_ext
+[1.333s] Creating /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/lib/python3.10/site-packages/ur-teleop-vision.egg-link (link to .)
+[1.334s] Installing gripper_relay_node script to /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/lib/ur_teleop_vision
+[1.334s] Installing hand_teleop_node script to /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/lib/ur_teleop_vision
+[1.334s] 
+[1.335s] Installed /home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision
+[1.335s] running symlink_data
+[1.335s] creating /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ament_index
+[1.335s] creating /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ament_index/resource_index
+[1.335s] creating /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ament_index/resource_index/packages
+[1.336s] symbolically linking /home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision/resource/ur_teleop_vision -> /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ament_index/resource_index/packages
+[1.336s] symbolically linking /home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision/package.xml -> /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ur_teleop_vision
+[1.336s] creating /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ur_teleop_vision/launch
+[1.337s] symbolically linking /home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision/launch/real_robot_teleop.launch.py -> /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ur_teleop_vision/launch
+[1.337s] symbolically linking /home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision/launch/sim_teleop.launch.py -> /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ur_teleop_vision/launch
+[1.338s] symbolically linking /home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision/launch/servo.launch.py -> /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ur_teleop_vision/launch
+[1.338s] symbolically linking /home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision/launch/teleop_vision.launch.py -> /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ur_teleop_vision/launch
+[1.339s] creating /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ur_teleop_vision/config
+[1.339s] symbolically linking /home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision/config/ur_servo_config.yaml -> /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ur_teleop_vision/config
+[1.339s] symbolically linking /home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision/config/teleop_params.yaml -> /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ur_teleop_vision/config
+[1.340s] creating /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ur_teleop_vision/models
+[1.340s] symbolically linking /home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision/models/gesture_recognizer.task -> /home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ur_teleop_vision/models
+[1.376s] Invoked command in '/home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision' returned '0': PYTHONPATH=/home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision/build --no-deps symlink_data

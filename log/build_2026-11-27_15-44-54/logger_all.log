@@ -1,0 +1,120 @@
+[0.176s] colcon DEBUG Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'ur_teleop_vision', '--symlink-install']
+[0.176s] colcon DEBUG Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['ur_teleop_vision'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x73cdd0905d80>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x73cdd09057b0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x73cdd09057b0>>, mixin_verb=('build',))
+[0.355s] colcon.colcon_core.package_discovery Level 1 discover_packages(colcon_meta) check parameters
+[0.355s] colcon.colcon_core.package_discovery Level 1 discover_packages(recursive) check parameters
+[0.355s] colcon.colcon_core.package_discovery Level 1 discover_packages(ignore) check parameters
+[0.355s] colcon.colcon_core.package_discovery Level 1 discover_packages(path) check parameters
+[0.355s] colcon.colcon_core.package_discovery Level 1 discover_packages(colcon_meta) discover
+[0.355s] colcon.colcon_core.package_discovery Level 1 discover_packages(recursive) discover
+[0.356s] colcon.colcon_core.package_discovery INFO Crawling recursively for packages in '/home/hoangtam/ros2_ws/src/Project_cuoiki'
+[0.356s] colcon.colcon_core.package_identification Level 1 _identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.356s] colcon.colcon_core.package_identification Level 1 _identify(.) by extension 'ignore'
+[0.356s] colcon.colcon_core.package_identification Level 1 _identify(.) by extension 'ignore_ament_install'
+[0.356s] colcon.colcon_core.package_identification Level 1 _identify(.) by extensions ['colcon_pkg']
+[0.356s] colcon.colcon_core.package_identification Level 1 _identify(.) by extension 'colcon_pkg'
+[0.356s] colcon.colcon_core.package_identification Level 1 _identify(.) by extensions ['colcon_meta']
+[0.356s] colcon.colcon_core.package_identification Level 1 _identify(.) by extension 'colcon_meta'
+[0.356s] colcon.colcon_core.package_identification Level 1 _identify(.) by extensions ['ros']
+[0.356s] colcon.colcon_core.package_identification Level 1 _identify(.) by extension 'ros'
+[0.365s] colcon.colcon_core.package_identification Level 1 _identify(.) by extensions ['cmake', 'python']
+[0.365s] colcon.colcon_core.package_identification Level 1 _identify(.) by extension 'cmake'
+[0.365s] colcon.colcon_core.package_identification Level 1 _identify(.) by extension 'python'
+[0.365s] colcon.colcon_core.package_identification Level 1 _identify(.) by extensions ['python_setup_py']
+[0.365s] colcon.colcon_core.package_identification Level 1 _identify(.) by extension 'python_setup_py'
+[0.365s] colcon.colcon_core.package_identification Level 1 _identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.365s] colcon.colcon_core.package_identification Level 1 _identify(build) by extension 'ignore'
+[0.365s] colcon.colcon_core.package_identification Level 1 _identify(build) ignored
+[0.365s] colcon.colcon_core.package_identification Level 1 _identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.365s] colcon.colcon_core.package_identification Level 1 _identify(install) by extension 'ignore'
+[0.366s] colcon.colcon_core.package_identification Level 1 _identify(install) ignored
+[0.366s] colcon.colcon_core.package_identification Level 1 _identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.366s] colcon.colcon_core.package_identification Level 1 _identify(log) by extension 'ignore'
+[0.366s] colcon.colcon_core.package_identification Level 1 _identify(log) ignored
+[0.366s] colcon.colcon_core.package_identification Level 1 _identify(ur_teleop_vision) by extensions ['ignore', 'ignore_ament_install']
+[0.366s] colcon.colcon_core.package_identification Level 1 _identify(ur_teleop_vision) by extension 'ignore'
+[0.366s] colcon.colcon_core.package_identification Level 1 _identify(ur_teleop_vision) by extension 'ignore_ament_install'
+[0.366s] colcon.colcon_core.package_identification Level 1 _identify(ur_teleop_vision) by extensions ['colcon_pkg']
+[0.366s] colcon.colcon_core.package_identification Level 1 _identify(ur_teleop_vision) by extension 'colcon_pkg'
+[0.366s] colcon.colcon_core.package_identification Level 1 _identify(ur_teleop_vision) by extensions ['colcon_meta']
+[0.366s] colcon.colcon_core.package_identification Level 1 _identify(ur_teleop_vision) by extension 'colcon_meta'
+[0.366s] colcon.colcon_core.package_identification Level 1 _identify(ur_teleop_vision) by extensions ['ros']
+[0.366s] colcon.colcon_core.package_identification Level 1 _identify(ur_teleop_vision) by extension 'ros'
+[0.368s] colcon.colcon_core.package_identification DEBUG Package 'ur_teleop_vision' with type 'ros.ament_python' and name 'ur_teleop_vision'
+[0.368s] colcon.colcon_core.package_discovery Level 1 discover_packages(recursive) using defaults
+[0.368s] colcon.colcon_core.package_discovery Level 1 discover_packages(ignore) discover
+[0.368s] colcon.colcon_core.package_discovery Level 1 discover_packages(ignore) using defaults
+[0.368s] colcon.colcon_core.package_discovery Level 1 discover_packages(path) discover
+[0.368s] colcon.colcon_core.package_discovery Level 1 discover_packages(path) using defaults
+[0.383s] colcon.colcon_core.package_discovery Level 1 discover_packages(prefix_path) check parameters
+[0.383s] colcon.colcon_core.package_discovery Level 1 discover_packages(prefix_path) discover
+[0.385s] colcon.colcon_installed_package_information.package_discovery DEBUG Found 463 installed packages in /opt/ros/humble
+[0.387s] colcon.colcon_core.package_discovery Level 1 discover_packages(prefix_path) using defaults
+[0.431s] colcon.colcon_core.verb Level 5 set package 'ur_teleop_vision' build argument 'cmake_args' from command line to 'None'
+[0.431s] colcon.colcon_core.verb Level 5 set package 'ur_teleop_vision' build argument 'cmake_target' from command line to 'None'
+[0.431s] colcon.colcon_core.verb Level 5 set package 'ur_teleop_vision' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.431s] colcon.colcon_core.verb Level 5 set package 'ur_teleop_vision' build argument 'cmake_clean_cache' from command line to 'False'
+[0.431s] colcon.colcon_core.verb Level 5 set package 'ur_teleop_vision' build argument 'cmake_clean_first' from command line to 'False'
+[0.431s] colcon.colcon_core.verb Level 5 set package 'ur_teleop_vision' build argument 'cmake_force_configure' from command line to 'False'
+[0.431s] colcon.colcon_core.verb Level 5 set package 'ur_teleop_vision' build argument 'ament_cmake_args' from command line to 'None'
+[0.431s] colcon.colcon_core.verb Level 5 set package 'ur_teleop_vision' build argument 'catkin_cmake_args' from command line to 'None'
+[0.431s] colcon.colcon_core.verb Level 5 set package 'ur_teleop_vision' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.431s] colcon.colcon_core.verb DEBUG Building package 'ur_teleop_vision' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision', 'merge_install': False, 'path': '/home/hoangtam/ros2_ws/src/Project_cuoiki/ur_teleop_vision', 'symlink_install': True, 'test_result_base': None}
+[0.431s] colcon.colcon_core.executor INFO Executing jobs using 'parallel' executor
+[0.433s] colcon.colcon_parallel_executor.executor.parallel DEBUG run_until_complete
+[0.433s] colcon.colcon_ros.task.ament_python.build INFO Building ROS package in '/home/hoangtam/ros2_ws/src/Project_cuoiki/ur_teleop_vision' with build type 'ament_python'
+[0.433s] colcon.colcon_core.shell Level 1 create_environment_hook('ur_teleop_vision', 'ament_prefix_path')
+[0.435s] colcon.colcon_core.plugin_system INFO Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.435s] colcon.colcon_core.shell INFO Creating environment hook '/home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ur_teleop_vision/hook/ament_prefix_path.ps1'
+[0.437s] colcon.colcon_core.shell INFO Creating environment descriptor '/home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ur_teleop_vision/hook/ament_prefix_path.dsv'
+[0.438s] colcon.colcon_core.shell INFO Creating environment hook '/home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ur_teleop_vision/hook/ament_prefix_path.sh'
+[0.438s] colcon.colcon_core.shell INFO Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.438s] colcon.colcon_core.shell DEBUG Skip shell extension 'dsv' for command environment
+[0.703s] colcon.colcon_core.task.python.build INFO Building Python package in '/home/hoangtam/ros2_ws/src/Project_cuoiki/ur_teleop_vision'
+[0.703s] colcon.colcon_core.shell INFO Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.703s] colcon.colcon_core.shell DEBUG Skip shell extension 'dsv' for command environment
+[1.054s] colcon.colcon_core.task.python.build DEBUG Available setuptools commands: build_py, init_catalog, alias, easy_install, update_catalog, bdist_rpm, install_lib, rotate, test, egg_info, sdist, install, bdist_wheel, compile_catalog, setopt, build_clib, upload, install_egg_info, register, extract_messages, bdist_dumb, symlink_data, install_data, build_ext, build_scripts, bdist_egg, saveopts, build, check, bdist, upload_docs, clean, install_headers, dist_info, install_scripts, develop
+[1.351s] colcon.colcon_core.task.python.build DEBUG Available setuptools 'develop' options: --install-layout, --index-url, --always-unzip, --record, --no-find-links, --user, --uninstall, --prefix, --site-dirs, --upgrade, --script-dir, --exclude-scripts, --find-links, --build-directory, --editable, --version, --verbose, --multi-version, --no-user-cfg, --install-dir, --local-snapshots-ok, --force-installation-into-system-dir, --dry-run, --help, --egg-path, --optimize, --always-copy, --no-deps, --quiet, --zip-ok, --allow-hosts
+[1.360s] colcon.colcon_core.event_handler.log_command DEBUG Invoking command in '/home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision': PYTHONPATH=/home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision/build --no-deps symlink_data
+[1.809s] colcon.colcon_core.shell Level 1 create_environment_hook('ur_teleop_vision', 'pythonpath_develop')
+[1.809s] colcon.colcon_core.shell INFO Creating environment hook '/home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision/share/ur_teleop_vision/hook/pythonpath_develop.ps1'
+[1.809s] colcon.colcon_core.event_handler.log_command DEBUG Invoked command in '/home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision' returned '0': PYTHONPATH=/home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision/build --no-deps symlink_data
+[1.811s] colcon.colcon_core.shell INFO Creating environment descriptor '/home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision/share/ur_teleop_vision/hook/pythonpath_develop.dsv'
+[1.811s] colcon.colcon_core.shell INFO Creating environment hook '/home/hoangtam/ros2_ws/src/Project_cuoiki/build/ur_teleop_vision/share/ur_teleop_vision/hook/pythonpath_develop.sh'
+[1.813s] colcon.colcon_core.environment Level 1 checking '/home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision' for CMake module files
+[1.813s] colcon.colcon_core.environment Level 1 checking '/home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision' for CMake config files
+[1.814s] colcon.colcon_core.environment Level 1 checking '/home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/lib'
+[1.815s] colcon.colcon_core.environment Level 1 checking '/home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/bin'
+[1.815s] colcon.colcon_core.environment Level 1 checking '/home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/lib/pkgconfig/ur_teleop_vision.pc'
+[1.815s] colcon.colcon_core.environment Level 1 checking '/home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/lib/python3.10/site-packages'
+[1.815s] colcon.colcon_core.shell Level 1 create_environment_hook('ur_teleop_vision', 'pythonpath')
+[1.816s] colcon.colcon_core.shell INFO Creating environment hook '/home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ur_teleop_vision/hook/pythonpath.ps1'
+[1.816s] colcon.colcon_core.shell INFO Creating environment descriptor '/home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ur_teleop_vision/hook/pythonpath.dsv'
+[1.817s] colcon.colcon_core.shell INFO Creating environment hook '/home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ur_teleop_vision/hook/pythonpath.sh'
+[1.817s] colcon.colcon_core.environment Level 1 checking '/home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/bin'
+[1.817s] colcon.colcon_core.environment Level 1 create_environment_scripts_only(ur_teleop_vision)
+[1.817s] colcon.colcon_core.shell INFO Creating package script '/home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ur_teleop_vision/package.ps1'
+[1.818s] colcon.colcon_core.shell INFO Creating package descriptor '/home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ur_teleop_vision/package.dsv'
+[1.819s] colcon.colcon_core.shell INFO Creating package script '/home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ur_teleop_vision/package.sh'
+[1.819s] colcon.colcon_core.shell INFO Creating package script '/home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ur_teleop_vision/package.bash'
+[1.820s] colcon.colcon_core.shell INFO Creating package script '/home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/ur_teleop_vision/package.zsh'
+[1.820s] colcon.colcon_core.environment Level 1 create_file_with_runtime_dependencies(/home/hoangtam/ros2_ws/src/Project_cuoiki/install/ur_teleop_vision/share/colcon-core/packages/ur_teleop_vision)
+[1.821s] colcon.colcon_parallel_executor.executor.parallel DEBUG closing loop
+[1.821s] colcon.colcon_parallel_executor.executor.parallel DEBUG loop closed
+[1.821s] colcon.colcon_parallel_executor.executor.parallel DEBUG run_until_complete finished with '0'
+[1.822s] colcon.colcon_core.event_reactor DEBUG joining thread
+[1.859s] colcon.colcon_core.plugin_system INFO Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[1.860s] colcon.colcon_core.plugin_system INFO Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[1.860s] colcon.colcon_core.plugin_system INFO Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[1.860s] colcon.colcon_notification.desktop_notification INFO Sending desktop notification using 'notify2'
+[1.860s] colcon.colcon_notification.desktop_notification.notify2 DEBUG Failed to initialize notify2: org.freedesktop.DBus.Error.FileNotFound: Failed to connect to socket /run/user/1000/bus: No such file or directory
+[1.860s] colcon.colcon_core.event_reactor DEBUG joined thread
+[1.860s] colcon.colcon_core.shell INFO Creating prefix script '/home/hoangtam/ros2_ws/src/Project_cuoiki/install/local_setup.ps1'
+[1.862s] colcon.colcon_core.shell INFO Creating prefix util module '/home/hoangtam/ros2_ws/src/Project_cuoiki/install/_local_setup_util_ps1.py'
+[1.863s] colcon.colcon_core.shell INFO Creating prefix chain script '/home/hoangtam/ros2_ws/src/Project_cuoiki/install/setup.ps1'
+[1.864s] colcon.colcon_core.shell INFO Creating prefix script '/home/hoangtam/ros2_ws/src/Project_cuoiki/install/local_setup.sh'
+[1.864s] colcon.colcon_core.shell INFO Creating prefix util module '/home/hoangtam/ros2_ws/src/Project_cuoiki/install/_local_setup_util_sh.py'
+[1.865s] colcon.colcon_core.shell INFO Creating prefix chain script '/home/hoangtam/ros2_ws/src/Project_cuoiki/install/setup.sh'
+[1.865s] colcon.colcon_core.shell INFO Creating prefix script '/home/hoangtam/ros2_ws/src/Project_cuoiki/install/local_setup.bash'
+[1.866s] colcon.colcon_core.shell INFO Creating prefix chain script '/home/hoangtam/ros2_ws/src/Project_cuoiki/install/setup.bash'
+[1.866s] colcon.colcon_core.shell INFO Creating prefix script '/home/hoangtam/ros2_ws/src/Project_cuoiki/install/local_setup.zsh'
+[1.867s] colcon.colcon_core.shell INFO Creating prefix chain script '/home/hoangtam/ros2_ws/src/Project_cuoiki/install/setup.zsh'

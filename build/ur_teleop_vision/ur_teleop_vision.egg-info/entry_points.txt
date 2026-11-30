@@ -1,0 +1,4 @@
+[console_scripts]
+gripper_relay_node = ur_teleop_vision.gripper_relay_node:main
+hand_teleop_node = ur_teleop_vision.hand_teleop_node:main
+

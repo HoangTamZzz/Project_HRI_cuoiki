@@ -1,0 +1,66 @@
+##################################################
+# MoveIt Servo Configuration for UR3 / UR3e Robot
+# Section 4.2 Báo cáo Kỹ thuật & Hướng dẫn Triển khai
+##################################################
+
+use_gazebo: false # Overridden dynamically if running in simulation
+
+## Properties of incoming commands
+command_in_type: "speed_units" # "unitless" [-1:1] or "speed_units" [m/s, rad/s]
+scale:
+  linear: 0.6       # Max linear velocity scale (m/s)
+  rotational: 0.8   # Max angular velocity scale (rad/s)
+  joint: 0.5        # Max joint velocity scale
+
+## Latency compensation
+system_latency_compensation: 0.03
+
+## Properties of outgoing commands
+publish_period: 0.02          # 50 Hz publish frequency (1/50 = 0.02 s)
+low_latency_mode: false       # High priority on steady 50 Hz timing
+
+# Command output type: trajectory_msgs/JointTrajectory or std_msgs/Float64MultiArray
+command_out_type: trajectory_msgs/JointTrajectory
+
+# What to publish to joint controller
+publish_joint_positions: true
+publish_joint_velocities: true
+publish_joint_accelerations: false
+
+## Smoothing Filter
+smoothing_filter_plugin_name: "online_signal_smoothing::ButterworthFilterPlugin"
+
+## Planning Scene & Collision Monitor
+is_primary_planning_scene_monitor: false
+check_collisions: true
+collision_check_rate: 10.0 # 10 Hz collision checking
+collision_check_type: threshold_distance
+self_collision_proximity_threshold: 0.002
+scene_collision_proximity_threshold: 0.01
+collision_distance_safety_factor: 50.0
+min_allowable_collision_distance: 0.001
+
+## Joint state filtering
+low_pass_filter_coeff: 10.0
+
+## Kinematics & MoveGroup
+move_group_name: ur_manipulator
+planning_frame: base_link
+ee_frame_name: tool0
+robot_link_command_frame: base_link
+
+## Stopping behaviour (Watchdog)
+incoming_command_timeout: 0.1  # Auto stop if no command received within 100 ms
+num_outgoing_halt_msgs_to_publish: 4
+
+## Singularity Handling (Damped Least Squares)
+lower_singularity_threshold: 100.0     # Deceleration begins
+hard_stop_singularity_threshold: 200.0 # Hard stop
+joint_limit_margin: 0.05               # Joint limit safety margin [rad]
+
+## Topic names
+cartesian_command_in_topic: ~/delta_twist_cmds
+joint_command_in_topic: ~/delta_joint_cmds
+joint_topic: /joint_states
+status_topic: ~/status
+command_out_topic: /joint_trajectory_controller/joint_trajectory

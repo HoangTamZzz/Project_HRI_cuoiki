@@ -1,0 +1,28 @@
+hand_teleop_node:
+  ros__parameters:
+    camera_id: 0
+    frame_width: 640
+    frame_height: 480
+    alpha: 0.3
+    close_thresh: 0.22
+    open_thresh: 0.38
+    deadband: 0.03
+    max_linear_vel: 0.3
+    max_angular_vel: 0.5
+    gain_x: 2.0
+    gain_y: 1.5
+    gain_z: 1.5
+    publish_rate: 30.0
+    frame_id: "base_link"
+    show_gui: true
+    watchdog_timeout: 0.1
+
+gripper_relay_node:
+  ros__parameters:
+    gripper_action_name: "/robotiq_gripper_controller/gripper_cmd"
+    gripper_action_type: "gripper_command"
+    joint_name: "robotiq_85_left_knuckle_joint"
+    closed_position: 0.8
+    opened_position: 0.0
+    max_effort: 50.0
+    trajectory_duration: 0.5
